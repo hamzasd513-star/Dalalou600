@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b2b"><title>Daloul600 | نقاط</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><div class="brand">D<span>600</span></div><div class="sub">نظام إدارة النقاط</div></header>
+<main>
+<section id="login" class="panel"><h1>مرحبا بيك</h1><p>ادخل لحسابك لمتابعة النقاط</p><form id="loginForm"><input name="username" placeholder="اسم المستخدم" required><input name="password" type="password" placeholder="كلمة السر" required><button>دخول</button></form><small>نظام مستقل بنقاط افتراضية، لا يتصل تلقائياً بأي موقع آخر.</small></section>
+<section id="app" hidden>
+<div class="welcome"><div><small>الحساب</small><h2 id="who"></h2></div><button class="ghost" id="logout">خروج</button></div>
+<div class="balance"><small>رصيدك الحالي</small><strong id="balance">0</strong><span>نقطة</span></div>
+<div class="grid">
+<section class="panel"><h3>إنشاء حساب</h3><form id="createForm"><input name="username" placeholder="اسم المستخدم الجديد" required><input name="password" type="password" placeholder="كلمة سر (8 أحرف على الأقل)" required><select name="role"><option value="user">User</option><option value="agent">Agent (للإدارة فقط)</option></select><button>إنشاء</button></form></section>
+<section class="panel"><h3>تحويل نقاط</h3><form id="transferForm"><input name="toUsername" placeholder="اسم المستلم" required><input name="amount" type="number" min="1" step="1" placeholder="عدد النقاط" required><button>تحويل</button></form></section>
+<section class="panel adminOnly" id="creditPanel" hidden><h3>شحن تجريبي من الإدارة</h3><form id="creditForm"><input name="username" placeholder="اسم الحساب" required><input name="amount" type="number" min="1" step="1" placeholder="عدد النقاط" required><button>شحن نقاط افتراضية</button></form></section>
+<section class="panel"><h3>الحسابات</h3><div id="users"></div></section>
+<section class="panel"><h3>آخر المعاملات</h3><div id="transactions"></div></section></div>
+</section><div id="msg" role="status"></div></main><footer>Daloul600 • نقاط افتراضية مستقلة</footer><script src="/app.js"></script></body></html>
